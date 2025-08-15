@@ -1,0 +1,160 @@
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #191919;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+a {
+    color: #191919;
+    text-decoration: none;
+}
+
+/* --- Header Section --- */
+.header {
+    padding: 40px 20px 20px 20px;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+/* --- Main Content Section --- */
+.main-content {
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.promo-text {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 450px;
+    margin: 20px auto;
+    color: #333;
+}
+
+.order-button {
+    display: inline-block;
+    background-color: #EB1700;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 16px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.illustration {
+    max-width: 280px;
+    margin-top: 30px;
+}
+
+/* --- Footer Section --- */
+.footer {
+    background-color: #f9f9f9;
+    margin-top: 40px;
+    padding: 40px 20px;
+}
+
+.footer-logo {
+    width: 150px;
+}
+
+.footer-links-grid {
+display: flex;
+justify-content: space-around;
+align-items: flex-start;
+margin: 40px 0;
+flex-wrap: wrap;
+}
+
+.footer-link-item {
+flex-basis: 45%;
+margin-bottom: 20px;
+text-align: center;
+}
+
+.footer-link-item a {
+display: inline-block;
+background-color: #EB1700;
+color: white;
+padding: 12px 20px;
+border-radius: 8px;
+font-weight: bold;
+text-decoration: none;
+transition: background-color 0.3s ease;
+}
+
+.footer-link-item a:hover {
+background-color: #c31400;
+}
+
+.footer-link-item svg {
+display: block;
+margin: 0 auto 8px auto;
+width: 32px;
+height: 32px;
+fill: white;
+}
+.legal-info, .promo-details {
+    color: #767676;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.legal-info {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 20px;
+}
+
+.social-icons {
+    margin: 20px 0;
+}
+
+.social-icons a {
+    margin: 0 10px;
+}
+
+.social-icons svg {
+    width: 24px;
+    height: 24px;
+    fill: #767676;
+}
+
+.footer-nav a {
+    color: #767676;
+    font-weight: bold;
+}
+
+.promo-details {
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* --- Responsive Adjustments --- */
+@media (min-width: 500px) {
+    .footer-link-item {
+        flex-basis: 22%; /* Four items per row on larger screens */
+        margin-bottom: 0;
+    }
+}
